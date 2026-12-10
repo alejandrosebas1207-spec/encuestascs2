@@ -1,14 +1,14 @@
 /* Modo de contingencia Clima Social: conserva aplicación base y cartografía.
  * No almacena respuestas de Kobo ni coordenadas de encuestas en el teléfono. */
-const CACHE_NAME = 'clima-social-machala-v2.5.3';
+const CACHE_NAME = 'clima-social-machala-v2.5.4';
 const APP_SHELL = [
   '/',
   '/index.html',
-  '/style.css?v=2.5.3',
-  '/js/tipologias.js?v=2.5.3',
-  '/js/kobo-parser.js?v=2.5.3',
-  '/js/auditoria.js?v=2.5.3',
-  '/script.js?v=2.5.3',
+  '/style.css?v=2.5.4',
+  '/js/tipologias.js?v=2.5.4',
+  '/js/kobo-parser.js?v=2.5.4',
+  '/js/auditoria.js?v=2.5.4',
+  '/script.js?v=2.5.4',
   '/libs/maplibre-gl.js',
   '/libs/maplibre-gl.css',
   '/assets/icono.png',

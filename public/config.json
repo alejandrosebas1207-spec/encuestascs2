@@ -1,6 +1,6 @@
 {
   "estado": "STANDBY",
-  "version": "2.5.3",
+  "version": "2.5.4",
   "proyecto": "Encuesta Cantonal Machala Nov 2026",
   "canton": "MACHALA",
   "provincia": "El Oro",
@@ -54,8 +54,8 @@
   },
   "equipo": {
     "supervisores": {
-      "1": { "nombre": "Supervisor 1", "primerNombre": "Supervisor 1" },
-      "2": { "nombre": "Supervisor 2", "primerNombre": "Supervisor 2" }
+      "1": { "nombre": "Darwin Olivo", "primerNombre": "Darwin Olivo" },
+      "2": { "nombre": "Tatiana Pasquel", "primerNombre": "Tatiana Pasquel" }
     },
     "encuestadores": {}
   }
